@@ -32,15 +32,3 @@ git clone https://github.com/patidarr/ngs_pipeline.git
 - Haplotype Caller
 - snpEff, Annovar, SIFT, pph2, Custom Annotation
 
-
-Rulegraph
-
-
-![alt tag](rulegraph.png)
-
-
-
-
-
-DAG for example Sample
-![alt tag](dag.png)
