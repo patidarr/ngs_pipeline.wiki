@@ -1,7 +1,5 @@
-Welcome to the ngs_pipeline wiki!
-
 ## Introduction
-This is the implimentation of KhanLab NGS Pipeline using Snakemake.
+This is the implementation of KhanLab NGS Pipeline using Snakemake.
 ## Installation
 
 The easiest way to get this pipeline is to clone the repository.
